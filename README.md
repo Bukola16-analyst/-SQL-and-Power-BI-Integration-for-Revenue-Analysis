@@ -1,0 +1,1 @@
+In today’s data-driven business environment, combining SQL for data querying and Power BI for visualization is a powerful way to generate actionable insights. In this project, I explored how SQL and Power BI can be integrated to analyze revenue performance across regions, departments, and clients using real-world styled datasets.
